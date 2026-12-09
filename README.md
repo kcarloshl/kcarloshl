@@ -21,7 +21,7 @@
 
 ---
 
-## 📊 Estatísticas do GitHub
+##  Estatísticas do GitHub
 
 <div align="center">
 
@@ -37,7 +37,7 @@
 
 ---
 
-## 📈 Minha atividade no GitHub
+##  Minha atividade no GitHub
 
 <div align="center">
 
@@ -47,30 +47,30 @@
 
 ---
 
-## 👨‍💻 Sobre mim
+##  Sobre mim
 
 Olá! Sou estudante de **Sistemas de Informação** e utilizo este espaço para documentar meus aprendizados, compartilhar exercícios acadêmicos e desenvolver minhas habilidades na área de tecnologia.
 
-- 🎓 Estudante de Sistemas de Informação.
-- 💻 Estudos e práticas com C, C++, Java e C#.
-- 🧩 Programação Orientada a Objetos (POO).
-- ⚙️ Desenvolvimento de aplicações com Java Swing e .NET.
-- 🌐 Desenvolvimento web com HTML, CSS, JavaScript e Bootstrap.
-- 🖥️ Desenvolvimento backend com Node.js e Express.
-- 🔐 Estudos de autenticação de usuários e gerenciamento de sessões.
-- 🗄️ Bancos de dados relacionais e integração com aplicações.
-- 🧠 Algoritmos, estruturas de dados e padrões de projeto.
-- 🤖 Interesse em Arduino, robótica e sistemas embarcados.
-- 🔧 Controle de versão com Git e GitHub.
-- 📚 Organização de exercícios, práticas e projetos acadêmicos.
+-  Estudante de Sistemas de Informação.
+-  Estudos e práticas com C, C++, Java e C#.
+-  Programação Orientada a Objetos (POO).
+-  Desenvolvimento de aplicações com Java Swing e .NET.
+-  Desenvolvimento web com HTML, CSS, JavaScript e Bootstrap.
+-  Desenvolvimento backend com Node.js e Express.
+-  Estudos de autenticação de usuários e gerenciamento de sessões.
+-  Bancos de dados relacionais e integração com aplicações.
+-  Algoritmos, estruturas de dados e padrões de projeto.
+-  Interesse em Arduino, robótica e sistemas embarcados.
+-  Controle de versão com Git e GitHub.
+-  Organização de exercícios, práticas e projetos acadêmicos.
 
-🚀 **Meu objetivo é evoluir continuamente, transformar conhecimento em prática e desenvolver projetos que contribuam para minha formação como profissional de TI.**
+ **Meu objetivo é evoluir continuamente, transformar conhecimento em prática e desenvolver projetos que contribuam para minha formação como profissional de TI.**
 
 ---
 
-## 🛠️ Tecnologias e ferramentas
+##  Tecnologias e ferramentas
 
-### 💻 Linguagens de programação
+###  Linguagens de programação
 
 <div align="center">
 
@@ -78,7 +78,7 @@ Olá! Sou estudante de **Sistemas de Informação** e utilizo este espaço para 
 
 </div>
 
-### ⚙️ Plataformas e frameworks
+###  Plataformas e frameworks
 
 <div align="center">
 
@@ -86,7 +86,7 @@ Olá! Sou estudante de **Sistemas de Informação** e utilizo este espaço para 
 
 </div>
 
-### 🌐 Desenvolvimento web
+###  Desenvolvimento web
 
 <div align="center">
 
@@ -94,7 +94,7 @@ Olá! Sou estudante de **Sistemas de Informação** e utilizo este espaço para 
 
 </div>
 
-### 🗄️ Banco de dados
+###  Banco de dados
 
 <div align="center">
 
@@ -102,7 +102,7 @@ Olá! Sou estudante de **Sistemas de Informação** e utilizo este espaço para 
 
 </div>
 
-### 🤖 Robótica e sistemas embarcados
+###  Robótica e sistemas embarcados
 
 <div align="center">
 
@@ -110,7 +110,7 @@ Olá! Sou estudante de **Sistemas de Informação** e utilizo este espaço para 
 
 </div>
 
-### 🔧 Ferramentas de desenvolvimento
+###  Ferramentas de desenvolvimento
 
 <div align="center">
 
@@ -120,7 +120,7 @@ Olá! Sou estudante de **Sistemas de Informação** e utilizo este espaço para 
 
 ---
 
-## 📚 Repositórios acadêmicos
+##  Repositórios acadêmicos
 
 Repositórios dedicados aos exercícios, atividades, práticas e projetos desenvolvidos durante a graduação em Sistemas de Informação.
 
@@ -134,11 +134,11 @@ Repositórios dedicados aos exercícios, atividades, práticas e projetos desenv
 | [AEDs-II](https://github.com/kcarloshl/AEDs-II) | Listas, filas, pilhas e ponteiros |
 | [AEDs-III](https://github.com/kcarloshl/AEDs-III) | Grafos, manipulação de arquivos e algoritmos em C++ |
 
-📌 Esta seção será atualizada conforme novos repositórios e projetos forem adicionados ao meu percurso acadêmico.
+-> Esta seção será atualizada conforme novos repositórios e projetos forem adicionados ao meu percurso acadêmico.
 
 ---
 
-## 🚀 Projetos
+##  Projetos
 
 Projetos desenvolvidos durante os estudos e práticas de programação, envolvendo diferentes linguagens, tecnologias e conceitos de desenvolvimento de software.
 
@@ -152,7 +152,7 @@ Projetos desenvolvidos durante os estudos e práticas de programação, envolven
 
 <div align="center">
 
-### 💜 Sempre aprendendo, praticando e evoluindo.
+###  Sempre aprendendo, praticando e evoluindo.
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6C63FF,50:161B33,100:0D1117&height=110&section=footer" alt="Rodapé decorativo" />
 
